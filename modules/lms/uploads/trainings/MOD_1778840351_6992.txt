@@ -1,0 +1,3 @@
+leave types - sick leave , casual leave , loss of pay, exam leave
+ admin end - add leave types 
+leave tab employee - show holidays , casual leav avali 

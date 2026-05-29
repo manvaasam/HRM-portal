@@ -1,0 +1,6 @@
+.env
+scratch/
+production_cleanup/
+node_modules/
+vendor/
+.DS_Store

@@ -1,0 +1,334 @@
+/* modules/tasks/assets/css/tasks.css */
+
+/* Premium Cards */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: 25px;
+    border: none;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::after {
+    content: '';
+    position: absolute;
+    right: -20px;
+    top: -20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(30,135,49,0.1) 0%, rgba(30,135,49,0) 100%);
+}
+
+.stat-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: #e3f2fd;
+    color: #1565c0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.stat-info p {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #2c3e50;
+}
+
+/* Form Styles */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+.form-row .form-group {
+    flex: 1;
+}
+
+/* ============================================
+   Select2 overrides — high specificity fix
+   ============================================ */
+.select2-container--default .select2-selection--multiple {
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 10px !important;
+    padding: 6px 8px !important;
+    min-height: 50px !important;
+    background: #f8f9fa !important;
+}
+.select2-container--default.select2-container--focus .select2-selection--multiple {
+    border-color: var(--primary-green, #1e8731) !important;
+    background: #ffffff !important;
+    box-shadow: 0 0 0 3px rgba(30, 135, 49, 0.1) !important;
+    outline: none !important;
+}
+/* Make the inner list wrap properly */
+.select2-container--default .select2-selection--multiple .select2-selection__rendered {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    padding: 2px 0 !important;
+    overflow: visible !important;
+}
+/* Each selected tag */
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    background: var(--primary-green, #1e8731) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 20px !important;
+    padding: 4px 12px 4px 10px !important;
+    margin: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    max-width: none !important;
+    overflow: visible !important;
+    position: static !important;
+    float: none !important;
+    white-space: nowrap !important;
+    font-size: 0.82rem !important;
+    font-weight: 500 !important;
+    box-sizing: border-box !important;
+}
+/* The × remove button */
+.select2-container--default .select2-selection--multiple .select2-selection__choice .select2-selection__choice__remove,
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+    color: rgba(255,255,255,0.9) !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+    order: -1 !important; /* keep × on left */
+}
+/* Space between × and name */
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove + span,
+.select2-container--default .select2-selection--multiple .select2-selection__choice__display {
+    color: #fff !important;
+    margin-left: 5px !important;
+    font-weight: 500 !important;
+}
+
+/* Chat/Comments UI - Premium iOS Style */
+.task-view-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    height: calc(100vh - 120px); /* Fit to screen */
+    min-height: 600px;
+}
+
+.task-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.comments-section {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+    overflow: hidden;
+}
+
+.comments-header {
+    padding: 20px;
+    background: #fcfcfc;
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comments-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: #f8f9fa;
+}
+
+.comment {
+    max-width: 85%;
+    display: flex;
+    flex-direction: column;
+}
+
+.comment.received {
+    align-self: flex-start;
+}
+
+.comment.sent {
+    align-self: flex-end;
+}
+
+.comment-bubble {
+    padding: 14px 18px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.comment.received .comment-bubble {
+    background: #ffffff;
+    color: #333;
+    border: 1px solid #e1e4e8;
+    border-bottom-left-radius: 4px;
+}
+
+.comment.sent .comment-bubble {
+    background: linear-gradient(135deg, var(--primary-green) 0%, #176a26 100%);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.comment-meta {
+    font-size: 0.75rem;
+    margin-top: 6px;
+    color: #999;
+}
+
+.comment.sent .comment-meta {
+    text-align: right;
+}
+
+.sender-name {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.8rem;
+    color: #666;
+    margin-left: 5px;
+}
+
+.comment.sent .sender-name {
+    display: none;
+}
+
+.comment-input-area {
+    padding: 15px 20px;
+    background: #ffffff;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.comment-input-area input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 30px;
+    outline: none;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    background: #f8f9fa;
+}
+
+.comment-input-area input:focus {
+    border-color: var(--primary-green);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(30, 135, 49, 0.1);
+}
+
+.btn-send {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-green) 0%, #176a26 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 10px rgba(30,135,49,0.3);
+}
+
+.btn-send:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(30,135,49,0.4);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .task-view-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+    .comments-section {
+        min-height: 400px;
+    }
+}
+
+.status-update-form {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.status-update-form .form-input {
+    max-width: 250px;
+}
+
+@media (max-width: 576px) {
+    .status-update-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .status-update-form .form-input {
+        max-width: none;
+    }
+    .status-update-form .btn {
+        justify-content: center;
+    }
+}

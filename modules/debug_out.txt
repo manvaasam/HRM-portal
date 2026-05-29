@@ -1,0 +1,5 @@
+--- GET_REPORTS ---
+{"success":true,"stats":{"total_assigned":1,"completed":"1","pending":"0"},"records":[{"id":22,"training_id":9,"module_id":null,"employee_id":2,"status":"completed","score":null,"completed_at":"2026-05-17 08:25:49","training_title":"Java learning","is_mandatory":1,"first_name":"Nagaraj","last_name":"N","department_name":"Tech Team"}]}
+
+--- GET_ASSESSMENT_RESULTS ---
+{"success":true,"data":[{"id":27,"training_title":"Java learning","module_title":"Final Assessment ","first_name":"Nagaraj","last_name":"N","score":null,"completed_at":"2026-05-17 08:25:48"},{"id":26,"training_title":"Java learning","module_title":"Assessment test","first_name":"Nagaraj","last_name":"N","score":100,"completed_at":"2026-05-17 08:25:35"}]}

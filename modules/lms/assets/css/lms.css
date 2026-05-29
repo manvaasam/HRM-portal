@@ -1,0 +1,19 @@
+/* LMS pages — match portal typography (Inter, same as My Documents etc.) */
+.lms-portal-page,
+.lms-portal-page h1,
+.lms-portal-page h2,
+.lms-portal-page h3,
+.lms-portal-page h4,
+.lms-portal-page p,
+.lms-portal-page .stat-card,
+.lms-portal-page .stat-info h3,
+.lms-portal-page .stat-info p,
+.lms-portal-page .btn {
+    font-family: 'Inter', sans-serif;
+}
+
+.lms-portal-page .page-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+}
